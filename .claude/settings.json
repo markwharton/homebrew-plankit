@@ -3,5 +3,17 @@
     "allow": [
       "Bash(pk:*)"
     ]
+  },
+  "extraKnownMarketplaces": {
+    "plankit": {
+      "source": {
+        "source": "url",
+        "url": "https://plankit.com/marketplace.json"
+      },
+      "autoUpdate": true
+    }
+  },
+  "enabledPlugins": {
+    "plankit@plankit": true
   }
 }
