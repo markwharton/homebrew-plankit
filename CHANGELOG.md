@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [v0.2.46] - 2026-11-28
+
+### Maintenance
+
+- add plankit plugin entries to project settings (b307cae)
+- bump plankit to v1.10.4 (58cd3cc)
+
 ## [v0.2.45] - 2026-11-22
 
 ### Maintenance
@@ -375,3 +382,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 [v0.2.43]: https://github.com/markwharton/homebrew-plankit/compare/v0.2.42...v0.2.43
 [v0.2.44]: https://github.com/markwharton/homebrew-plankit/compare/v0.2.43...v0.2.44
 [v0.2.45]: https://github.com/markwharton/homebrew-plankit/compare/v0.2.44...v0.2.45
+[v0.2.46]: https://github.com/markwharton/homebrew-plankit/compare/v0.2.45...v0.2.46
