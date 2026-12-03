@@ -1,28 +1,28 @@
 class Plankit < Formula
   desc "Plan-driven development toolkit for Claude Code"
   homepage "https://plankit.com/pk/"
-  version "1.10.4"
+  version "1.10.5"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/markwharton/plankit/releases/download/v#{version}/pk-darwin-arm64"
-      sha256 "43aeaa8db2d932433c38e891868e8585057e3435787456de7a061fd02c742133"
+      sha256 "7fe325a92e52e87b15a9633ae41076361ef567049b1afa95a56157d7d5532526"
     end
     on_intel do
       url "https://github.com/markwharton/plankit/releases/download/v#{version}/pk-darwin-amd64"
-      sha256 "c6c971404415b082c0b6bc22c5250cc6f3eff33bdc1e92033bed8e3a5fab0797"
+      sha256 "be3eb2b2a5137ab6ca6539e3cba28b3e1ce431e729636f83b8ac969b5b357428"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/markwharton/plankit/releases/download/v#{version}/pk-linux-arm64"
-      sha256 "6fe91751fad17b615cee43b87a1e37eea9b7ea261e4141ba891515bdfe5abc3d"
+      sha256 "aedbb92e5192e67c35c7cb0c3f359cb09cb5cd879fe6fff4205597bad2b9c3a2"
     end
     on_intel do
       url "https://github.com/markwharton/plankit/releases/download/v#{version}/pk-linux-amd64"
-      sha256 "74fcf420fccdacd6077455a98b3b503258a6ff569f8f9d9f4fc7a9a0cd21f6e4"
+      sha256 "67d74457dafb98c7913cb903e707b16f5d8528d722fd6b5e5617184d8d11169f"
     end
   end
 
